@@ -4,7 +4,11 @@
 
 고객이 결제하면 사장님은 방문을 등록하고, 쿠폰과 포인트를 적용합니다. 쌓인 거래 이력은 매장별 매출과 고객 등급 분석에 쓰입니다. **StoreCRM**은 이 과정을 연결한 5인 팀 파이널 프로젝트입니다.
 
-[배포 서비스](https://www.crm.n-e.kr/) · [원본 팀 저장소](https://github.com/sm-k-dev/team1crm) · [이재준의 기여](#ljj-contribution)
+## 🚀 배포 서비스 바로가기
+
+### [🌐 www.crm.n-e.kr](https://www.crm.n-e.kr/)
+
+[원본 팀 저장소](https://github.com/sm-k-dev/team1crm) · [이재준의 기여](#ljj-contribution)
 
 ---
 
